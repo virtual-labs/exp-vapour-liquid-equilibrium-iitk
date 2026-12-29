@@ -73,16 +73,16 @@ $\frac{V}{F} = \frac{z_{1} - x_{1}}{y_{1} - x_{1}}$ (8)
 </colgroup>
 <thead>
 <tr class="header">
-<th><p><img src="/mnt/data/theory_media/media/image1.png"
-style="width:3.45in;height:2.99994in"
-alt="Figure 1. T–x–y diagram for benzene (1)–toluene (2) at 101.325 kPa. Curves: Raoult’s law; symbols: Geankoplis [2]. Line A→E is the heating path for z₁ = 0.40: B, bubble point; C, two-phase state at 98.25 °C (x₁ = 0.304, y₁ = 0.516, V/F = 0.45); D, dew point." /></p>
+<!-- <th><p><img src="/mnt/data/theory_media/media/image1.png" -->
+<!-- style="width:3.45in;height:2.99994in" -->
+<c><image src="images/Figure1.png"></c><br>
 <p>Figure 1. T–x–y diagram for benzene (1)–toluene (2) at 101.325 kPa.
 Curves: Raoult’s law; symbols: Geankoplis [2]. Line A→E is the heating
 path for z₁ = 0.40: B, bubble point; C, two-phase state at 98.25 °C (x₁
 = 0.304, y₁ = 0.516, V/F = 0.45); D, dew point.</p></th>
-<th><p><img src="/mnt/data/theory_media/media/image3.png"
-style="width:3.2in;height:3.11299in"
-alt="Figure 2. x–y diagram at 101.325 kPa: Raoult’s law (solid), constant ᾱ₁₂ = 2.47 (dashed) and Geankoplis [2] (symbols)." /></p>
+<!-- <th><p><img src="/mnt/data/theory_media/media/image3.png" -->
+<!-- style="width:3.2in;height:3.11299in" -->
+<c><image src="images/Figure2.png"></c><br>
 <p>Figure 2. x–y diagram at 101.325 kPa: Raoult’s law (solid), constant
 ᾱ₁₂ = 2.47 (dashed) and Geankoplis [2] (symbols).</p></th>
 </tr>
@@ -133,10 +133,10 @@ Lowering the pressure lowers the boiling temperature and *raises* α₁₂
 (Figure 3). For an equimolar liquid, α₁₂ is 3.01 at 20 kPa, 2.49 at 1
 atm and 2.20 at 300 kPa.
 
-<img src="/mnt/data/theory_media/media/image2.png"
-style="width:6.5in;height:2.67861in"
-alt="Figure 3. (a) α₁₂ along the 1 atm bubble curve from the Antoine equation (line) and reference equations of state [11–13] (symbols). (b) α₁₂ and bubble temperature of an equimolar liquid against total pressure." />
-
+<!-- <img src="/mnt/data/theory_media/media/image2.png" -->
+<!-- style="width:6.5in;height:2.67861in" -->
+<!-- alt="Figure 3. (a) α₁₂ along the 1 atm bubble curve from the Antoine equation (line) and reference equations of state [11–13] (symbols). (b) α₁₂ and bubble temperature of an equimolar liquid against total pressure." /> -->
+<c><image src="images/Figure 3. (a).png"></c><br>
 Figure 3. (a) α₁₂ along the 1 atm bubble curve from the Antoine equation
 (line) and reference equations of state \[11–13\] (symbols). (b) α₁₂ and
 bubble temperature of an equimolar liquid against total pressure.
@@ -158,10 +158,10 @@ For a 95 %/5 % split, benzene–toluene (ᾱ = 2.47) needs 6.5 stages, α =
 α below about 1.1 are usually impractical by ordinary distillation \[5,
 15\].
 
-<img src="/mnt/data/theory_media/media/image4.png"
-style="width:6.5in;height:3.08275in"
-alt="Figure 4. (a) Constant-α x–y curves for α₁₂ = 1–8 (2.47* = benzene–toluene). (b) Fenske minimum stages against α₁₂ for three product purities." />
-
+<!-- <img src="/mnt/data/theory_media/media/image4.png" -->
+<!-- style="width:6.5in;height:3.08275in" -->
+<!-- alt="Figure 4. (a) Constant-α x–y curves for α₁₂ = 1–8 (2.47* = benzene–toluene). (b) Fenske minimum stages against α₁₂ for three product purities." /> -->
+<c><image src="images/Figure 4. (a).png"></c><br>
 Figure 4. (a) Constant-α x–y curves for α₁₂ = 1–8 (2.47\* =
 benzene–toluene). (b) Fenske minimum stages against α₁₂ for three
 product purities.
