@@ -2,37 +2,88 @@
   "version": 2.0,
   "questions": [
     {
-      "question": "This is a Sample Question 1?",
+      "question": "At 100 °C the vapour pressures of benzene and toluene are 180.45 kPa and 74.26 kPa. A liquid containing x₁ = 0.40 is at its bubble point at this temperature. The mole fraction of benzene in the equilibrium vapour is closest to:",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "0.400",
+        "b": "0.618",
+        "c": "0.712",
+        "d": "0.254"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "Explanation 1 for option 1: Incorrect. This simply repeats the liquid composition, which would be true only if α₁₂ = 1. Benzene is more volatile, so the vapour must be richer in benzene.",
+        "b": "Explanation 2 for option 2: Correct. Eq. (3) gives Pbub = 0.40(180.45) + 0.60(74.26) = 116.74 kPa. Then y₁ = 0.40 × 180.45 / 116.74 = 0.618.",
+        "c": "Explanation 3 for option 3: Incorrect. This value is obtained by dividing by 101.325 kPa instead of the actual bubble-point pressure. At 100 °C a liquid with x₁ = 0.40 boils at 116.74 kPa, not at 1 atm. The resulting “mole fractions” would not sum to one.",
+        "d": "Explanation 4 for option 4: Incorrect. This value, 0.40 × 74.26 / 116.74, uses toluene’s vapour pressure in place of benzene’s. It is not a mole fraction of benzene."
       },
-      "correctAnswer": "a",
+      "correctAnswer": "b",
       "difficulty": "beginner"
     },
     {
-      "question": "This is a Sample Question 2?",
+      "question": "For a binary system with constant relative volatility α₁₂ = 2.5, the vapour in equilibrium with a liquid containing x₁ = 0.30 has y₁ equal to:",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "0.750",
+        "b": "0.517",
+        "c": "0.300",
+        "d": "0.146"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "Explanation 1 for option 1: Incorrect. This is αx₁ = 2.5 × 0.30 without the denominator of Eq. (11). Without the denominator, y₁ could exceed 1 for larger x₁",
+        "b": "Explanation 2 for option 2: Correct. From Eq. (11), y₁ = 2.5(0.30)/[1 + 1.5(0.30)] = 0.75/1.45 = 0.517.",
+        "c": "Explanation 3 for option 3: Incorrect. y₁ = x₁ applies only when α₁₂ = 1, which corresponds to the 45° line.",
+        "d": "Explanation 4 for option 4: Incorrect. This applies the inverse relation of Eq. (11), treating 0.30 as a vapour composition and calculating the liquid in equilibrium with it."
       },
-      "correctAnswer": "c",
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "A benzene–toluene feed with z₁ = 0.40 is brought to 98.25 °C at 101.325 kPa, where the equilibrium compositions are x₁ = 0.304 and y₁ = 0.516. The fraction of the feed vaporised, V/F, is:",
+      "answers": {
+        "a": "0.55",
+        "b": "0.45",
+        "c": "0.40",
+        "d": "0.78"
+      },
+      "explanations": {
+        "a": "Explanation 1 for option 1: Incorrect. (y₁ − z₁)/(y₁ − x₁) = 0.116/0.212 = 0.55 is the liquid fraction L/F. Using the wrong arm of the lever is a common mistake.",
+        "b": "Explanation 2 for option 2: Correct. By the lever rule (Eq. 8), V/F = (z₁ − x₁)/(y₁ − x₁) = (0.40 − 0.304)/(0.516 − 0.304) = 0.096/0.212 = 0.45.",
+        "c": "Explanation 3 for option 3: Incorrect. The feed mole fraction of benzene is not the vaporised fraction. Using it confuses a composition with a phase amount.",
+        "d": "Explanation 4 for option 4: Incorrect. z₁/y₁ = 0.78 would be correct only if the liquid contained no benzene (x₁ = 0). It neglects the benzene remaining in the liquid."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "A benzene–toluene column at total reflux is to produce a distillate with xD = 0.95 and a bottoms with xB = 0.05. Using ‾12 = 2.47, the minimum number of theoretical stages from the Fenske equation is approximately:",
+      "answers": {
+        "a": "3.3",
+        "b": "6.5",
+        "c": "2.8",
+        "d": "146"
+      },
+      "explanations": {
+        "a": "Explanation 1 for option 1: Incorrect. This uses only ln(0.95/0.05)/ln 2.47 = 2.94/0.904 = 3.3. It accounts for enrichment at the top but omits the bottoms term (1 − xB)/xB.",
+        "b": "Explanation 2 for option 2: Correct. Nmin = ln[(0.95/0.05)(0.95/0.05)]/ln 2.47 = ln 361/0.904 = 5.89/0.904 = 6.5 stages, including the reboiler.",
+        "c": "Explanation 3 for option 3: Incorrect. This mixes logarithm bases, using log₁₀ 361 = 2.56 in the numerator with ln 2.47 = 0.904 in the denominator. Both logarithms must have the same base.",
+        "d": "Explanation 4 for option 4: Incorrect. Dividing 361 by 2.47 ignores the logarithmic form of the Fenske equation. Each stage multiplies the separation ratio by α, so the number of stages is a logarithm ratio."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "If the operating pressure of a benzene–toluene column is reduced from 101.3 kPa to 20 kPa, the relative volatility of an equimolar liquid will:",
+      "answers": {
+        "a": "Increase, from about 2.5 to about 3.0",
+        "b": "Decrease, because the vapour pressures are lower",
+        "c": "Remain unchanged, because Raoult’s law does not contain the total pressure in α",
+        "d": "Fall to 1.0, forming an azeotrope"
+      },
+      "explanations": {
+        "a": "Explanation 1 for option 1: Correct. Lowering P lowers the bubble temperature (from 92 °C to about 45 °C). Because toluene has the larger enthalpy of vaporisation, its vapour pressure falls more steeply with temperature. The ratio P1sat/P2sat therefore rises, from 2.49 to about 3.01 (Figure 3b), and the separation becomes easier.",
+        "b": "Explanation 2 for option 2: Incorrect. Both vapour pressures are indeed lower, but α depends on their ratio, not on their magnitudes. The ratio increases at lower temperature.",
+        "c": "Explanation 3 for option 3: Incorrect. Although P cancels in α = P1sat/P2sat, the pressure fixes the boiling temperature, and the vapour-pressure ratio depends strongly on temperature. So α does change with pressure indirectly.",
+        "d": "Explanation 4 for option 4: Incorrect. Benzene–toluene is a nearly ideal system and does not form an azeotrope at any practical pressure. α₁₂ stays well above 1 over the whole range."
+      },
+      "correctAnswer": "a",
       "difficulty": "beginner"
     }
   ]

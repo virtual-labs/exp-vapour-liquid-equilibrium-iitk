@@ -2,35 +2,86 @@
   "version": 2.0,
   "questions": [
     {
-      "question": "This is a Sample Question 1?",
+      "question": "According to Raoult’s law, the partial pressure of component i in the vapour above an ideal liquid solution is equal to:",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "y<sub>i</sub>P<sub>i</sub><sup>sat</sup>",
+        "b": "x<sub>i</sub>P<sub>i</sub><sup>sat</sup>",
+        "c": "x<sub>i</sub>P",
+        "d": "P<sub>i</sub><sup>sat</sup>/x<sub>i</sub>"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "Explanation 1 for option 1: Incorrect. Raoult’s law relates the partial pressure to the composition of the liquid, not the vapour. The vapour mole fraction enters through Dalton’s law, pi = yiP, and multiplies the total pressure, not the vapour pressure.",
+        "b": "Explanation 2 for option 2: Correct. For an ideal solution each component exerts a partial pressure equal to its liquid mole fraction times its pure-component vapour pressure at the same temperature, pi = xiPisat.",
+        "c": "Explanation 3 for option 3: Incorrect. The product xiP has no physical meaning in VLE. The partial pressure is yiP (Dalton), and the total pressure P is not the property that drives the escape of molecules of i from the liquid.",
+        "d": "Explanation 4 for option 4: Incorrect. Dividing by xi would make the partial pressure increase as the component becomes more dilute, which is the opposite of the observed behaviour. As xi → 0 the partial pressure must tend to zero."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "At a fixed pressure, the bubble-point temperature of a liquid mixture is the temperature at which:",
+      "answers": {
+        "a": "The last drop of liquid vaporises",
+        "b": "The first bubble of vapour is formed",
+        "c": "The more volatile component boils as a pure liquid",
+        "d": "The liquid and vapour have identical compositions"
+      },
+      "explanations": {
+        "a": "Explanation 1 for option 1: Incorrect. Vaporisation of the last drop of liquid defines the dew point (approached on heating from the two-phase side). For a mixture it lies at a higher temperature than the bubble point.",
+        "b": "Explanation 2 for option 2: Correct. The bubble point is the state at which a saturated liquid is in equilibrium with an infinitesimal amount of vapour, that is, the onset of boiling. It is found from Σx<sub>i</sub>K<sub>i</sub> = 1",
+        "c": "Explanation 3 for option 3: Incorrect. The normal boiling point of pure benzene (80.1 °C) is lower than the bubble point of any benzene–toluene mixture. The mixture begins to boil at a temperature between the boiling points of the two pure components.",
+        "d": "Explanation 4 for option 4: Incorrect. At the bubble point of an ideal mixture the first vapour is richer in the more volatile component. Equal compositions occur only for a pure component or at an azeotrope."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+     {
+      "question": "The relative volatility α₁₂ of component 1 with respect to component 2 is defined as:",
+      "answers": {
+        "a": "P<sub>1</sub><sup>sat</sup>-P<sub>2</sub><sup>sat</sup>",
+        "b": " y<sub>1</sub>/x<sub>1</sub>",
+        "c": "y<sub>1</sub>/x<sub>1</sub>/y<sub>2</sub>/x<sub>2</sub>",
+        "d": "x<sub>1</sub>/y<sub>1</sub> x<sub>2</sub>/y<sub>2</sub>"
+      },
+      "explanations": {
+        "a": "Explanation 1 for option 1: Incorrect. Relative volatility is a dimensionless ratio, not a pressure difference. For an ideal system it equals the ratio P<sub>1</sub><sup>sat</sup>/P<sub>2</sub><sup>sat</sup>.",
+        "b": "Explanation 2 for option 2: Incorrect. y₁/x₁ is the K-value of component 1 alone. It depends on the total pressure and does not compare the two components.",
+        "c": "Explanation 3 for option 3: Correct. α₁₂ is the ratio of the K-values, (y₁/x₁)/(y₂/x₂). It measures how much more readily component 1 enters the vapour than component 2, and for an ideal system it reduces to P<sub>1</sub><sup>sat</sup>/P<sub>2</sub><sup>sat</sup>.",
+        "d": "Explanation 4 for option 4: Incorrect. This is the product of the reciprocal K-values, not their ratio. It has no standard meaning in VLE."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+     {
+      "question": "For an ideal binary mixture at constant temperature, the bubble-point (saturated-liquid) curve on a P–x–y diagram is:",
+      "answers": {
+        "a": "A straight line joining P<sub>2</sub><sup>sat</sup>at x₁ = 0 to P<sub>1</sub><sup>sat</sup> at x₁ = 1",
+        "b": "A curve lying below the dew-point curve",
+        "c": "A horizontal line at the total pressure",
+        "d": "A curve passing through a maximum at an intermediate composition"
+      },
+      "explanations": {
+        "a": "Explanation 1 for option 1: Correct. Summing Raoult’s law gives P =  P<sub>2</sub><sup>sat</sup> + (P<sub>1</sub><sup>sat</sup> − P<sub>2</sub><sup>sat</sup>)x₁. At fixed T both vapour pressures are constants, so P is linear in x₁.",
+        "b": "Explanation 2 for option 2: Incorrect. On a P–x–y diagram the bubble-point line lies above the dew-point curve. Increasing pressure condenses a vapour, so the liquid region is at the top.",
+        "c": "Explanation 3 for option 3: Incorrect. A horizontal line at fixed P is a tie line within the two-phase region, not the bubble-point curve, which varies with composition.",
+        "d": "Explanation 4 for option 4: Incorrect. A maximum in the bubble-pressure curve indicates a positive-deviation, minimum-boiling azeotrope. This cannot occur in an ideal system obeying Raoult’s law."
       },
       "correctAnswer": "a",
       "difficulty": "beginner"
     },
-    {
-      "question": "This is a Sample Question 2?",
+     {
+      "question": "When a benzene–toluene liquid is in equilibrium with its vapour, the vapour is:",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "Richer in toluene than the liquid",
+        "b": "Of the same composition as the liquid",
+        "c": "Richer in benzene than the liquid",
+        "d": "Of a composition that depends only on the amount of liquid present"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "Explanation 1 for option 1: Incorrect. Toluene has the lower vapour pressure (higher boiling point, 110.6 °C), so it is concentrated in the liquid, not the vapour.",
+        "b": "Explanation 2 for option 2: Incorrect. Identical compositions would mean α₁₂ = 1, and distillation would be impossible. For benzene–toluene, α₁₂ ≈ 2.4–2.6",
+        "c": "Explanation 3 for option 3: Correct. Benzene has the higher vapour pressure, so K1 = (P<sub>1</sub><sup>sat</sup>/P > 1 and y₁ > x₁. For example, a liquid with x₁ = 0.40 is in equilibrium with a vapour with y₁ = 0.62 at 1 atm. This enrichment is the basis of distillation.",
+        "d": "Explanation 4 for option 4: Incorrect. Equilibrium compositions are intensive properties fixed by T and P (phase rule: F = 2). They do not depend on the quantity of each phase present."
       },
       "correctAnswer": "c",
       "difficulty": "beginner"
