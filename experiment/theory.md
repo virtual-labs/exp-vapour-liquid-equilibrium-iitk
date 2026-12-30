@@ -4,20 +4,20 @@
 
 When a liquid mixture is in equilibrium with its vapour, temperature,
 pressure and the fugacity of each component are equal in the two phases.
-By the phase rule, $F = C - \pi + 2$; a binary two-phase system has two
+By the phase rule, F=C - π +2; a binary two-phase system has two
 degrees of freedom. Fixing *P* and *x*₁ therefore fixes *T* and *y*₁.
 For an ideal-gas vapour (Dalton’s law, *p*<sub>i</sub> =
 *y*<sub>i</sub>*P*) above an ideal liquid solution (similar, non-polar
 molecules such as benzene and toluene), each partial pressure equals
-*x*<sub>i</sub>$P_{i}^{sat}$, which is **Raoult’s law** \[1, 9\]:
+x<sub>iP</sub><sub><sub>i</sub><sup>sat</sup>, which is **Raoult’s law** \[1, 9\]:
 
-$y_{i}P = x_{i}P_{i}^{sat}(T)\quad\quad(i = 1,2)$ (1)
+<c><image src="images/eq.1.png"></c><br>
+
 
 The pure-component vapour pressure is given by the **Antoine equation**
 \[10\] with the constants in Table 1:
 
-$\ln\frac{P_{i}^{sat}}{kPa} = A_{i} - \frac{B_{i}}{T/^{\circ}C + C_{i}}$
-(2)
+<c><image src="images/eq.2.png"></c><br>
 
 Table 1. Antoine constants (*P* in kPa, *T* in °C) and normal boiling
 points \[1\].
@@ -39,24 +39,21 @@ The **dew point** is where the first liquid drop forms in a vapour. At
 fixed *T*, summing Raoult’s law over both components gives a straight
 bubble-pressure line:
 
-$P_{bub} = x_{1}P_{1}^{sat} + x_{2}P_{2}^{sat}$ (3)
+<c><image src="images/eq.3.png"></c><br>
 
 Inside the two-phase region, the coexisting compositions at a given
 (*T*, *P*) are
 
-$x_{1} = \frac{P - P_{2}^{sat}}{P_{1}^{sat} - P_{2}^{sat}},\quad\quad y_{1} = \frac{x_{1}P_{1}^{sat}}{P}$
-(4)
+<c><image src="images/eq.4.png"></c><br>
 
 and the dew-pressure curve is
 
-$P_{dew} = \frac{1}{y_{1}/P_{1}^{sat} + y_{2}/P_{2}^{sat}}$ (5)
+<c><image src="images/eq.5.png"></c><br>
 
 At fixed *P* (the usual case in distillation), the bubble and dew
 temperatures are found iteratively from
 
-$x_{1}P_{1}^{sat}(T) + x_{2}P_{2}^{sat}(T) = P$ (6)
-
-$\frac{y_{1}P}{P_{1}^{sat}(T)} + \frac{y_{2}P}{P_{2}^{sat}(T)} = 1$ (7)
+<c><image src="images/eq.67.png"></c><br>
 
 Figure 1 shows the resulting T–x–y diagram at 1 atm. Heating a liquid
 with *z*₁ = 0.40 (line A→E), boiling starts at 95.1 °C with a first
@@ -64,7 +61,7 @@ vapour of *y*₁ = 0.622. It ends at 101.4 °C when the last drop, *x*₁ =
 0.216, vaporises. Between these points, the fraction vaporised follows
 from a mass balance, the **lever rule**:
 
-$\frac{V}{F} = \frac{z_{1} - x_{1}}{y_{1} - x_{1}}$ (8)
+<c><image src="images/eq.8.png"></c><br>
 
 <table>
 <colgroup>
@@ -96,22 +93,18 @@ path for z₁ = 0.40: B, bubble point; C, two-phase state at 98.25 °C (x₁
 The **K-value** and the **relative volatility** of benzene with respect
 to toluene are \[3–6\]
 
-$K_{i} = \frac{y_{i}}{x_{i}} = \frac{P_{i}^{sat}}{P}$ (9)
-
-$\alpha_{12} = \frac{K_{1}}{K_{2}} = \frac{y_{1}/x_{1}}{y_{2}/x_{2}} = \frac{P_{1}^{sat}(T)}{P_{2}^{sat}(T)}$
-(10)
+<c><image src="images/eq.910.png"></c><br>
 
 Eliminating *y*₂ and *x*₂ gives the **constant-α equilibrium relation**
 used in McCabe–Thiele and Fenske calculations:
 
-$y_{1} = \frac{\alpha_{12}x_{1}}{1 + \left( \alpha_{12} - 1 \right)x_{1}}\quad\quad \Leftrightarrow \quad\quad x_{1} = \frac{y_{1}}{\alpha_{12} - \left( \alpha_{12} - 1 \right)y_{1}}$
-(11)
+<c><image src="images/eq.11.png"></c><br>
 
 At 1 atm, α₁₂ falls from 2.605 at the top of a column (80.1 °C) to 2.350
 at the bottom (110.6 °C). The column average is taken as the geometric
 mean:
 
-${\alpha ‾}_{12} = = 2.47$ (12)
+<c><image src="images/eq.12.png"></c><br>
 
 Table 2 and Figure 2 show that the calculated curve agrees with
 literature data within 0.013 in *x*₁ and 0.009 in *y*₁. Directly
@@ -150,8 +143,7 @@ distillation cannot separate them. The **Fenske equation** \[8\] gives
 the minimum number of stages for a distillate *x*<sub>D</sub> and
 bottoms *x*<sub>B</sub>:
 
-$N_{\min} = \frac{\ln\left\lbrack \frac{x_{D}}{1 - x_{D}} \cdot \frac{1 - x_{B}}{x_{B}} \right\rbrack}{\ln{\alpha ‾}_{12}}$
-(13)
+<c><image src="images/eq.13.png"></c><br>
 
 For a 95 %/5 % split, benzene–toluene (ᾱ = 2.47) needs 6.5 stages, α =
 1.5 needs 14.5 and α = 1.1 needs about 62 (Figure 4b). Separations with
@@ -171,4 +163,4 @@ low pressure. For non-ideal mixtures such as ethanol–water, an activity
 coefficient *γ*<sub>i</sub> is added, which can produce an azeotrope
 \[1, 7\]:
 
-$y_{i}P = x_{i}\gamma_{i}P_{i}^{sat}(T)$ (14)
+<c><image src="images/eq.14.png"></c><br>
