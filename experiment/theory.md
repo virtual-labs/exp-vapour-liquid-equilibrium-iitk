@@ -9,7 +9,7 @@ degrees of freedom. Fixing *P* and *x*₁ therefore fixes *T* and *y*₁.
 For an ideal-gas vapour (Dalton’s law, *p*<sub>i</sub> =
 *y*<sub>i</sub>*P*) above an ideal liquid solution (similar, non-polar
 molecules such as benzene and toluene), each partial pressure equals
-x<sub>iP</sub><sub><sub>i</sub><sup>sat</sup>, which is **Raoult’s law** \[1, 9\]:
+x<sub>iP</sub><sub><sub>i</sub></sub><sup>sat</sup>, which is **Raoult’s law** \[1, 9\]:
 
 <c><image src="images/eq.1.png"></c><br>
 
