@@ -4,20 +4,21 @@
 
 When a liquid mixture is in equilibrium with its vapour, temperature,
 pressure and the fugacity of each component are equal in the two phases.
-By the phase rule, $F = C - \pi + 2$; a binary two-phase system has two
+By the phase rule, F=C - π +2; a binary two-phase system has two
 degrees of freedom. Fixing *P* and *x*₁ therefore fixes *T* and *y*₁.
 For an ideal-gas vapour (Dalton’s law, *p*<sub>i</sub> =
 *y*<sub>i</sub>*P*) above an ideal liquid solution (similar, non-polar
 molecules such as benzene and toluene), each partial pressure equals
-*x*<sub>i</sub>$P_{i}^{sat}$, which is **Raoult’s law** \[1, 9\]:
+x<sub>iP</sub><sub><sub>i</sub><sup>sat</sup>, which is **Raoult’s law** \[1, 9\]:
 
-$y_{i}P = x_{i}P_{i}^{sat}(T)\quad\quad(i = 1,2)$ (1)
+y<sub>i</sub>P=x<sub>i</sub>P<sub>i</sub><sup>sat</sup>(T)  (i=1,2)             	eq.(1)
+
 
 The pure-component vapour pressure is given by the **Antoine equation**
 \[10\] with the constants in Table 1:
 
-$\ln\frac{P_{i}^{sat}}{kPa} = A_{i} - \frac{B_{i}}{T/^{\circ}C + C_{i}}$
-(2)
+lnP<sub>i</sub><sup>sat</sup>/kPa=A<sub>i</sub>-B<sub>i</sub>/T/C+C<sub>i</sub>
+eq.(2)
 
 Table 1. Antoine constants (*P* in kPa, *T* in °C) and normal boiling
 points \[1\].
