@@ -1,0 +1,1 @@
+ To construct the P–x–y, T–x–y and x–y diagrams of the ideal binary system benzene–toluene using Raoult’s law, to determine its relative volatility, and to relate relative volatility to the ease of separation by distillation.
