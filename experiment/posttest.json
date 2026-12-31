@@ -11,7 +11,7 @@
       },
       "explanations": {
         "a": "Explanation 1 for option 1: Incorrect. This simply repeats the liquid composition, which would be true only if α₁₂ = 1. Benzene is more volatile, so the vapour must be richer in benzene.",
-        "b": "Explanation 2 for option 2: Correct. Eq. (3) gives Pbub = 0.40(180.45) + 0.60(74.26) = 116.74 kPa. Then y₁ = 0.40 × 180.45 / 116.74 = 0.618.",
+        "b": "Explanation 2 for option 2: Correct. Eq. (3) gives P<sub>bub</sub> = 0.40(180.45) + 0.60(74.26) = 116.74 kPa. Then y₁ = 0.40 × 180.45 / 116.74 = 0.618.",
         "c": "Explanation 3 for option 3: Incorrect. This value is obtained by dividing by 101.325 kPa instead of the actual bubble-point pressure. At 100 °C a liquid with x₁ = 0.40 boils at 116.74 kPa, not at 1 atm. The resulting “mole fractions” would not sum to one.",
         "d": "Explanation 4 for option 4: Incorrect. This value, 0.40 × 74.26 / 116.74, uses toluene’s vapour pressure in place of benzene’s. It is not a mole fraction of benzene."
       },
@@ -53,7 +53,7 @@
       "difficulty": "beginner"
     },
     {
-      "question": "A benzene–toluene column at total reflux is to produce a distillate with xD = 0.95 and a bottoms with xB = 0.05. Using ‾12 = 2.47, the minimum number of theoretical stages from the Fenske equation is approximately:",
+      "question": "A benzene–toluene column at total reflux is to produce a distillate with x<sub>D</sub> = 0.95 and a bottoms with x<sub>B</sub> = 0.05. Using α <sup>-</sup>12 = 2.47, the minimum number of theoretical stages from the Fenske equation is approximately:",
       "answers": {
         "a": "3.3",
         "b": "6.5",
@@ -61,8 +61,8 @@
         "d": "146"
       },
       "explanations": {
-        "a": "Explanation 1 for option 1: Incorrect. This uses only ln(0.95/0.05)/ln 2.47 = 2.94/0.904 = 3.3. It accounts for enrichment at the top but omits the bottoms term (1 − xB)/xB.",
-        "b": "Explanation 2 for option 2: Correct. Nmin = ln[(0.95/0.05)(0.95/0.05)]/ln 2.47 = ln 361/0.904 = 5.89/0.904 = 6.5 stages, including the reboiler.",
+        "a": "Explanation 1 for option 1: Incorrect. This uses only ln(0.95/0.05)/ln 2.47 = 2.94/0.904 = 3.3. It accounts for enrichment at the top but omits the bottoms term (1 − x<sub>B</sub>)/x<sub>B</sub>.",
+        "b": "Explanation 2 for option 2: Correct. Nx<sub>min</sub> = ln[(0.95/0.05)(0.95/0.05)]/ln 2.47 = ln 361/0.904 = 5.89/0.904 = 6.5 stages, including the reboiler.",
         "c": "Explanation 3 for option 3: Incorrect. This mixes logarithm bases, using log₁₀ 361 = 2.56 in the numerator with ln 2.47 = 0.904 in the denominator. Both logarithms must have the same base.",
         "d": "Explanation 4 for option 4: Incorrect. Dividing 361 by 2.47 ignores the logarithmic form of the Fenske equation. Each stage multiplies the separation ratio by α, so the number of stages is a logarithm ratio."
       },
@@ -80,7 +80,7 @@
       "explanations": {
         "a": "Explanation 1 for option 1: Correct. Lowering P lowers the bubble temperature (from 92 °C to about 45 °C). Because toluene has the larger enthalpy of vaporisation, its vapour pressure falls more steeply with temperature. The ratio P1sat/P2sat therefore rises, from 2.49 to about 3.01 (Figure 3b), and the separation becomes easier.",
         "b": "Explanation 2 for option 2: Incorrect. Both vapour pressures are indeed lower, but α depends on their ratio, not on their magnitudes. The ratio increases at lower temperature.",
-        "c": "Explanation 3 for option 3: Incorrect. Although P cancels in α = P1sat/P2sat, the pressure fixes the boiling temperature, and the vapour-pressure ratio depends strongly on temperature. So α does change with pressure indirectly.",
+        "c": "Explanation 3 for option 3: Incorrect. Although P cancels in α = Px<sub>1</sub><sup>sat</sup>/Px<sub>2</sub><sup>sat</sup>, the pressure fixes the boiling temperature, and the vapour-pressure ratio depends strongly on temperature. So α does change with pressure indirectly.",
         "d": "Explanation 4 for option 4: Incorrect. Benzene–toluene is a nearly ideal system and does not form an azeotrope at any practical pressure. α₁₂ stays well above 1 over the whole range."
       },
       "correctAnswer": "a",
