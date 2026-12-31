@@ -10,10 +10,10 @@
         "d": "P<sub>i</sub><sup>sat</sup>/x<sub>i</sub>"
       },
       "explanations": {
-        "a": "Explanation 1 for option 1: Incorrect. Raoult’s law relates the partial pressure to the composition of the liquid, not the vapour. The vapour mole fraction enters through Dalton’s law, pi = yiP, and multiplies the total pressure, not the vapour pressure.",
-        "b": "Explanation 2 for option 2: Correct. For an ideal solution each component exerts a partial pressure equal to its liquid mole fraction times its pure-component vapour pressure at the same temperature, pi = xiPisat.",
-        "c": "Explanation 3 for option 3: Incorrect. The product xiP has no physical meaning in VLE. The partial pressure is yiP (Dalton), and the total pressure P is not the property that drives the escape of molecules of i from the liquid.",
-        "d": "Explanation 4 for option 4: Incorrect. Dividing by xi would make the partial pressure increase as the component becomes more dilute, which is the opposite of the observed behaviour. As xi → 0 the partial pressure must tend to zero."
+        "a": "Explanation 1 for option 1: Incorrect. Raoult’s law relates the partial pressure to the composition of the liquid, not the vapour. The vapour mole fraction enters through Dalton’s law,p<sub>i</sub> = y<sub>i</sub>P, and multiplies the total pressure, not the vapour pressure.",
+        "b": "Explanation 2 for option 2: Correct. For an ideal solution each component exerts a partial pressure equal to its liquid mole fraction times its pure-component vapour pressure at the same temperature, p<sub>i</sub> = x<sub>iP</sub><sub>i</sub><sup>sat</sup>.",
+        "c": "Explanation 3 for option 3: Incorrect. The product x<sub>i</sub>P has no physical meaning in VLE. The partial pressure is y<sub>i</sub>P (Dalton), and the total pressure P is not the property that drives the escape of molecules of i from the liquid.",
+        "d": "Explanation 4 for option 4: Incorrect. Dividing by x<sub>i</sub> would make the partial pressure increase as the component becomes more dilute, which is the opposite of the observed behaviour. As x<sub>i</sub> → 0 the partial pressure must tend to zero."
       },
       "correctAnswer": "b",
       "difficulty": "beginner"
